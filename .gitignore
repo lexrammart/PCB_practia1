@@ -1,0 +1,28 @@
+# KiCad
+.history/
+*.kicad_prl
+
+# Backups y temporales de KiCad
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.bck
+*.lck
+~*.lck
+fp-info-cache
+
+# macOS
+.DS_Store
+
+# Archivos de manufactura
+*.gbr
+*.drl
+*.pos
+EOF
+
+# Exportaciones 3D / CAD
+*.step
+*.stp
+*.wrl
+*.dxf
