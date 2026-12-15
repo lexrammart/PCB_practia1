@@ -10,7 +10,6 @@
 		(rev "1.0")
 		(company "UAMOTORS")
 		(comment 1 "Autor: Jorge Alejandro Ramirez Martinez")
-		(comment 2 "100% THT - ESP32 38-pin + LoRa + JST-XH")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x12"
