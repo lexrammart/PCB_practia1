@@ -3758,7 +3758,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "075c12fb-d92a-5bac-8f96-07e837ec8663")
+		(uuid "d2cdb61b-4e81-578a-8fbf-478d09552dc1")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -3769,8 +3769,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c5f380f9-b05d-5514-ab4a-39258078a841")
-		(property "Reference" "R21"
+		(uuid "96901bc8-fa2f-5eb6-9ca3-d2c9f39b4506")
+		(property "Reference" "R8"
 			(at 217.17 107.188 90)
 			(effects
 				(font
@@ -3814,15 +3814,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "c1c59963-1351-51f9-aabc-2fb512c4720d")
+			(uuid "58abed88-a64b-59ea-a1c0-fd185354b515")
 		)
 		(pin "2"
-			(uuid "5cce19ec-5bf4-5f35-af8b-563dcb1187c7")
+			(uuid "ab6e21ee-804b-56e9-ad43-174cd69be7e4")
 		)
 		(instances
 			(project "PCB_practia1"
 				(path "/1a8e9b79-7d91-4fbe-bedc-231e7e23f41c"
-					(reference "R21")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -3836,7 +3836,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "64b4be0f-ed59-53f2-9b57-fc302a3b9bfe")
+		(uuid "5ff281e9-fb45-5f34-a12c-202ce74e9248")
 	)
 	(global_label "RPM_RR"
 		(shape input)
@@ -3867,7 +3867,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "85e63bd3-f755-51bc-8764-623699ca156b")
+		(uuid "99333cda-ddf6-5615-ad9c-edd05847c889")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -3878,8 +3878,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "14be6e7b-cb0d-5677-948d-ce04934bc096")
-		(property "Reference" "R18"
+		(uuid "fc818c1c-9b36-5ef9-84a9-60e6fc907a67")
+		(property "Reference" "R7"
 			(at 194.31 109.728 90)
 			(effects
 				(font
@@ -3923,15 +3923,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "12aca75d-2150-59e4-913c-68d4efecbc3c")
+			(uuid "698966fd-9312-5399-b771-5568b730f870")
 		)
 		(pin "2"
-			(uuid "8069bf4f-1907-5a9c-9a58-a3bedc4f71a7")
+			(uuid "43867aeb-e775-5e75-b154-62ce2ac80609")
 		)
 		(instances
 			(project "PCB_practia1"
 				(path "/1a8e9b79-7d91-4fbe-bedc-231e7e23f41c"
-					(reference "R18")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -3945,7 +3945,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "97bdf821-4976-5cef-9b77-42314b5d353d")
+		(uuid "3227ef2e-db63-5546-8938-b1782a2a20f3")
 	)
 	(global_label "RPM_RF"
 		(shape input)
@@ -3976,7 +3976,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "22eea27a-1098-5189-9063-c894089d24a4")
+		(uuid "6788ac7c-7563-5f33-8d3f-dc2a45a09c10")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -3987,8 +3987,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ea888707-7d23-5956-ab63-4e0cb0e34eca")
-		(property "Reference" "R19"
+		(uuid "e9250cd8-8058-5b7d-a9f5-0a0e27b8b78e")
+		(property "Reference" "R6"
 			(at 217.17 112.268 90)
 			(effects
 				(font
@@ -4032,15 +4032,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "e1528c31-94a6-5161-ba6c-9ec34de4412f")
+			(uuid "09e5d7a5-eae2-5d7d-b544-0768e51d0c2d")
 		)
 		(pin "2"
-			(uuid "2b37ada8-79da-5d0d-8d7d-d2c4fc718755")
+			(uuid "8f63048f-ebf5-548a-bb71-464a807af22a")
 		)
 		(instances
 			(project "PCB_practia1"
 				(path "/1a8e9b79-7d91-4fbe-bedc-231e7e23f41c"
-					(reference "R19")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -4054,7 +4054,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0d53ca45-675d-5b5b-8d31-726d96dc0f88")
+		(uuid "0ee7ede5-4af2-591d-9ade-f7b4622b2b2c")
 	)
 	(global_label "RPM_LF"
 		(shape input)
@@ -4085,7 +4085,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ac5e0f9f-5f84-5755-ac0c-66e6a33aa5d7")
+		(uuid "330a40e2-6cc1-502a-a9e8-d2371337407b")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -4096,8 +4096,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9c8f39db-290d-553b-b91a-a0a18fddaa4b")
-		(property "Reference" "R20"
+		(uuid "ecf72cb6-13bf-5dcb-875b-03c4df1ae442")
+		(property "Reference" "R5"
 			(at 194.31 114.808 90)
 			(effects
 				(font
@@ -4141,15 +4141,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "b42ce8b2-b1af-560a-b8b4-e8eda7da6d2a")
+			(uuid "85824667-470f-55aa-9841-e2186a12b864")
 		)
 		(pin "2"
-			(uuid "2e753626-b664-5521-9c3a-efe422c4231b")
+			(uuid "e8871e37-989b-5fbe-b94e-17ff869f8548")
 		)
 		(instances
 			(project "PCB_practia1"
 				(path "/1a8e9b79-7d91-4fbe-bedc-231e7e23f41c"
-					(reference "R20")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -4163,7 +4163,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6f943eab-6f13-5007-9e9a-76206103f3c4")
+		(uuid "edccee24-2a68-5023-86f7-170f11dcbe1c")
 	)
 	(global_label "RPM_LR"
 		(shape input)
