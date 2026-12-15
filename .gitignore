@@ -28,3 +28,10 @@ EOF
 *.dxf
 
 *.pdf
+
+# Carcasa / scripts de Autodesk Fusion (local)
+enclosure/
+*.stl
+*.3mf
+*.f3d
+*.f3z
