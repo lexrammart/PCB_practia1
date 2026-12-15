@@ -26,3 +26,5 @@ EOF
 *.stp
 *.wrl
 *.dxf
+
+*.pdf
